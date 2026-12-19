@@ -1,6 +1,3 @@
-import os
-
-
 def final_price(amount: int) -> int:
     # Сумма заказа должна быть больше нуля.
     if amount <= 0:
