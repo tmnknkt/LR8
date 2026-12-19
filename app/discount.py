@@ -3,7 +3,7 @@ def final_price(amount: int) -> int:
     if amount <= 0:
         raise ValueError("Сумма заказа должна быть положительной")
     # От 5000 рублей включительно действует скидка 5 %.
-    if amount >= 5000:
+    if amount >= 6000:
         # Целочисленное деление отбрасывает копейки.
         return amount * 95 // 100
     return amount
